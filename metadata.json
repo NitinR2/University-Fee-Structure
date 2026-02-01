@@ -1,0 +1,5 @@
+{
+  "name": "University Fee Structure",
+  "description": "An AI agent helper that researches and summarizes college fees, tuition, and housing costs based on specific user scenarios, with Google Sheets friendly export.",
+  "requestFramePermissions": []
+}
